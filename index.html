@@ -4,19 +4,35 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
     <link rel="stylesheet" href="./assets/css/crystalroot.css">
     <title>CrystalRoot Store</title>
 </head>
-<body>
+
+<body class="grid-container">
 
 <!-- Top Navbar -->
 
     <nav class="navbar">
-        <div class="branding"><h1><i class="fa-light fa-moon"></i>CrystalRoots Store</h1></div>
-        <menu class="dropdown-menu"><i class="fa-light fa-bars"></i></menu>
+        <div class="branding">
+            <img src="./assets/imgs/blue-magic-crystal-icon-removebg-preview.png" alt="blue magic crystal roots store icon">
+            <h1 class="gradient-text">ROOtS Store</h1>
+        </div>
+        
+        <div class="dropdown-menu">
+
+            <a href="#" class="main-link"><i class="fa-solid fa-bars fa-2x gradient-text"></i></a>
+
+            <div class="sub-menu">
+                <a href="#">Home</a>
+                <a href="#">Catalog</a>
+                <a href="#">About Me</a>
+                <a href="#">Contact</a>
+            </div>
+        </div>
     </nav>
+
 <!--  form filter -->
     <section class="filter">
 
@@ -27,7 +43,7 @@
             <select id="sort" name="options">
                 <option value="price">Price</option>
                 <option value="type">Type</option>
-                <option value="chakras">Associated Chakras</option>
+                <option value="chakras">Associated Chakras<option>
                 <option value="energy">Energy Type</option>
             </select>
 
@@ -35,11 +51,13 @@
 
     </section>
 
-    <main>
-        <!-- Main container gallery -->
+
+<!-- MAIN GALLERY -->
+    <main class="flex-container">
+    <!-- Main container gallery -->
         <div class="main-content">
 
-            <!-- Cards section each one is a flex-item-->
+    <!-- Cards section each one is a flex-item-->
             <div class="flex-item card-body">
                         <div class="card-top pa-1"></div>
                         <div class="card-content">
@@ -122,32 +140,34 @@
             </div>
         </div>
 
-        <!-- Pagination down Navbar -->
+<!-- Pagination down Navbar -->
 
-        <nav class="pagination-nav" aria-label="Navigation pages">
+            <nav class="pagination-nav" aria-label="Navigation pages">
 
-            <ul class="pagination">
+                <ul class="pagination">
 
-                    <li class="page-item"><a class="page-link" href="#" aria-label="Previous page">‹‹</a></li>
+                        <li class="page-item"><a class="page-link" href="#">‹‹</a></li>
 
-                    <li class="page-item"><a class="page-link" href="#" aria-label="Go tpo the page 1">1</a></li>
-                    <li class="page-item"><a class="page-link" href="#" aria-label="Go tpo the page 2">2</a></li>
-                    <li class="page-item"><a class="page-link" href="#" aria-label="Current page, 3">3</a></li>
-                    <li class="page-item"><a class="page-link" href="#" aria-label="Go to the page 4">4</a></li>
-                    <li class="page-item"><a class="page-link" href="#" aria-label="Go to the page 5">5</a></li>
+                        <li class="page-item"><a class="page-link" href="#">1</a></li>
+                        <li class="page-item"><a class="page-link" href="#">2</a></li>
+                        <li class="page-item"><a class="page-link" href="#">3</a></li>
+                        <li class="page-item"><a class="page-link" href="#">4</a></li>
+                        <li class="page-item"><a class="page-link" href="#">5</a></li>
 
-                    <li class="page-item"><a class="page-link" href="#" aria-label="Next page">››</a></li>
-            </ul>
-        </nav>
-
+                        <li class="page-item"><a class="page-link" href="#">››</a></li>
+                </ul>
+            </nav>
+        
 
     </main>
+
+<!-- DOWN NAVBAR FOOTER -->
     <footer class="down-footer">
-        <div>
+        <div class="gradient-text">
             <i class="fa-brands fa-facebook"></i>
             <i class="fa-brands fa-instagram"></i>
         </div>
-        <p><small>All Rights Reserved</small></p>
+        <p class="gradient-text"><small>All Rights Reserved</small></p>
 
     </footer>
 
